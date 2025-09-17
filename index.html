@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bento Grid Demo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 160px;
+      gap: 20px;
+      width: 100%;
+      max-width: 1100px;
+    }
+    .card {
+      border-radius: 12px;
+      padding: 20px;
+      color: #111;
+      font-weight: 600;
+      font-size: 18px;
+      background: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .purple { background: #6c5ce7; color: white; }
+    .yellow { background: #f9c74f; }
+    .white { background: #ffffff; }
+    .card h2 { margin: 0 0 10px; font-size: 22px; }
+    .card p { margin: 0; font-size: 14px; font-weight: 400; }
+
+    /* Layout placement */
+    .social { grid-column: span 2; grid-row: span 2; }
+    .schedule { grid-column: span 1; grid-row: span 2; }
+    .create { grid-column: span 1; grid-row: span 1; }
+    .write { grid-column: span 1; grid-row: span 1; }
+    .manage { grid-column: span 1; grid-row: span 1; }
+    .growth { grid-column: span 1; grid-row: span 1; }
+    .followers { grid-column: span 2; grid-row: span 1; }
+
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid">
+    <div class="card purple social">
+      <h2>Social Media 10x Faster with AI</h2>
+      <p>⭐⭐⭐⭐⭐ Over 4,000 5-star reviews</p>
+    </div>
+
+    <div class="card yellow create">
+      <h2>Create and schedule content quicker.</h2>
+      <button>Create Post</button>
+    </div>
+
+    <div class="card white manage">
+      <h2>Manage multiple accounts and platforms.</h2>
+    </div>
+
+    <div class="card yellow write">
+      <h2>Write your content using AI.</h2>
+    </div>
+
+    <div class="card white growth">
+      <h2>>56% faster audience growth</h2>
+    </div>
+
+    <div class="card purple schedule">
+      <h2>Schedule to social media.</h2>
+    </div>
+
+    <div class="card purple followers">
+      <h2>Grow followers with non-stop content.</h2>
+      <p>Follower Growth: 20,642 → 89,532</p>
+    </div>
+  </div>
+</body>
+</html>
